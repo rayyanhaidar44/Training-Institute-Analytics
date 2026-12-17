@@ -39,6 +39,7 @@ Training institutes manage high volumes of student data spanning marketing leads
 │   └── 04_Views_For_PowerBI.sql        # Pre-aggregated SQL views powering Power BI visuals
 └── powerbi/
     └── training_institute_dashboard.pbix  # Interactive Power BI dashboard (~10.8 MB)
+```
 
 
 ---
